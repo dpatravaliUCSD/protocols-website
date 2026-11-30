@@ -373,7 +373,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="how-shared-password-protection-works" class="level2">
 <h2 class="anchored" data-anchor-id="how-shared-password-protection-works">How shared-password protection works</h2>
-<p>Every visitor uses the username <code>protocols</code> and the same shared password. The browser displays its built-in username/password prompt; email codes and individual Cloudflare Access accounts are not required for this approach.</p>
+<p>Every visitor uses the username <code>Goldrath Lab</code> (case-sensitive, including the space) and the same shared password. The browser displays its built-in username/password prompt; email codes and individual Cloudflare Access accounts are not required for this approach.</p>
 <p><code>scripts/cloudflare-worker.js</code> is the source file. The deployed <code>_worker.js</code> is a Cloudflare Pages Function in advanced mode, which handles requests before forwarding authorized requests to <code>env.ASSETS.fetch(request)</code>.</p>
 <p>The implementation:</p>
 <ul>
@@ -474,7 +474,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul>
 <li>Set <strong>Settings &gt; Runtime &gt; Fail open / closed</strong> to <strong>Fail closed</strong>, so exhausting the Functions allowance does not expose static files without authentication.</li>
 <li>Verify that the production deployment includes <code>_worker.js</code> and uses <code>SITE_PASSWORD</code>.</li>
-<li>Test in a private browser window: missing or incorrect credentials must block pages, images, and direct downloads; the username <code>protocols</code> and the shared password must allow them.</li>
+<li>Test in a private browser window: missing or incorrect credentials must block pages, images, and direct downloads; the username <code>Goldrath Lab</code> and the shared password must allow them.</li>
 <li>If preview deployments are enabled, verify their authentication too. Older deployments created before adding the Function may still need Cloudflare Access protection or removal.</li>
 <li>If Cloudflare Access was enabled earlier, remove overlapping Access protection only after verifying Basic Authentication. Keep preview protection where still needed.</li>
 <li>Cloudflare protection applies to the Cloudflare deployment. Review any separate GitHub Pages site and public repository access before considering the documentation private.</li>

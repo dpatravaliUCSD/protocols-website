@@ -26,8 +26,8 @@ export default {
       return deny();
     }
 
-    // Everyone uses the username "protocols".
-    const expected = encoder.encode(`protocols:${env.SITE_PASSWORD}`);
+    // Everyone uses the username "Goldrath Lab".
+    const expected = encoder.encode(`Goldrath Lab:${env.SITE_PASSWORD}`);
     const [actualHash, expectedHash] = await Promise.all([
       crypto.subtle.digest("SHA-256", supplied),
       crypto.subtle.digest("SHA-256", expected),
