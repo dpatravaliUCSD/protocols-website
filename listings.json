@@ -1,12 +1,5 @@
 [
   {
-    "listing": "/protocols/Pertub_Seq/MB6.Perturb-seq/index.html",
-    "items": [
-      "/protocols/Pertub_Seq/MB6.Perturb-seq/10X_protocol.html",
-      "/protocols/Pertub_Seq/MB6.Perturb-seq/Perturb-seq_ High throughput functional genomics at single cell resolution - 10x Genomics.html"
-    ]
-  },
-  {
     "listing": "/protocols/Crispr Cas9 Electroporation/MaxCyte/index.html",
     "items": [
       "/protocols/Crispr Cas9 Electroporation/MaxCyte/RNP Electroporation_Protocol_Jinyong for Tianda.html"
@@ -18,6 +11,25 @@
       "/protocols/Crispr Cas9 Electroporation/Lonza/index.html",
       "/protocols/Crispr Cas9 Electroporation/MaxCyte/index.html",
       "/protocols/Crispr Cas9 Electroporation/Neon/index.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Crispr Cas9 Electroporation/Neon/index.html",
+    "items": [
+      "/protocols/Crispr Cas9 Electroporation/Neon/Cas9_RNP_electroporation.html",
+      "/protocols/Crispr Cas9 Electroporation/Neon/MAN0017851_CRISPR_Cas9_T_cell_gene_editing_using_Neon_UB.html",
+      "/protocols/Crispr Cas9 Electroporation/Neon/Neon_Cas9_RNP.html",
+      "/protocols/Crispr Cas9 Electroporation/Neon/Neon_Electroporation_466243.full.html",
+      "/protocols/Crispr Cas9 Electroporation/Neon/RNP_Electroporation_Protocol_GoldrathLab.html",
+      "/protocols/Crispr Cas9 Electroporation/Neon/neon_device_man.html",
+      "/protocols/Crispr Cas9 Electroporation/Neon/neon_device_qrc.html"
+    ]
+  },
+  {
+    "listing": "/protocols/General Cloning/MB1.plasmid_production/index.html",
+    "items": [
+      "/protocols/General Cloning/MB1.plasmid_production/Addgene_ Protocol - How to Inoculate a Bacterial Culture.html",
+      "/protocols/General Cloning/MB1.plasmid_production/Addgene_ Protocol - How to Streak a Plate.html"
     ]
   },
   {
@@ -33,144 +45,69 @@
     ]
   },
   {
-    "listing": "/protocols/Transfection and Transduction/Plat_E/index.html",
+    "listing": "/protocols/Pertub_Seq/MB6.Perturb-seq/index.html",
     "items": [
-      "/protocols/Transfection and Transduction/Plat_E/NES 042924 CD8 T cell transduction and double transduction.html",
-      "/protocols/Transfection and Transduction/Plat_E/Plating PlatE from frozen 2025-04-17_ATM.html",
-      "/protocols/Transfection and Transduction/Plat_E/RetroProduction_Immunity.html",
-      "/protocols/Transfection and Transduction/Plat_E/Mirus.html",
-      "/protocols/Transfection and Transduction/Plat_E/Transfection.html",
-      "/protocols/Transfection and Transduction/Plat_E/Transfection Protocol.html",
-      "/protocols/Transfection and Transduction/Plat_E/Virus production in 10 cm - PlatE.html"
+      "/protocols/Pertub_Seq/MB6.Perturb-seq/10X_protocol.html",
+      "/protocols/Pertub_Seq/MB6.Perturb-seq/Perturb-seq_ High throughput functional genomics at single cell resolution - 10x Genomics.html"
     ]
   },
   {
-    "listing": "/protocols/Transfection and Transduction/Retronectin/index.html",
+    "listing": "/protocols/Pertub_Seq/index.html",
     "items": [
-      "/protocols/Transfection and Transduction/Retronectin/NES 042924 CD8 T cell transduction and double transduction.html",
-      "/protocols/Transfection and Transduction/Retronectin/Transduction - High Quality.html",
-      "/protocols/Transfection and Transduction/Retronectin/Transduction using retro.html"
+      "/protocols/Pertub_Seq/10X_planning_guide.html",
+      "/protocols/Pertub_Seq/MB6.Perturb-seq/10X_protocol.html",
+      "/protocols/Pertub_Seq/MB5.NextGEMSingleCell5_v2_CellSurfaceProtein_RevA.html",
+      "/protocols/Pertub_Seq/MB6.Perturb-seq/index.html",
+      "/protocols/Pertub_Seq/MB6.Perturb-seq/Perturb-seq_ High throughput functional genomics at single cell resolution - 10x Genomics.html",
+      "/protocols/Pertub_Seq/sgRNA_Viral_transduction_Wei_2019.html"
     ]
   },
   {
-    "listing": "/protocols/Transfection and Transduction/Polybrene/index.html",
+    "listing": "/protocols/FACS/Misc/index.html",
     "items": [
-      "/protocols/Transfection and Transduction/Polybrene/Polybrene_Spinfection.html",
-      "/protocols/Transfection and Transduction/Polybrene/Reporter-gene transduction of P14 into LCMV Armstrong infected mice for tissue embedding.html",
-      "/protocols/Transfection and Transduction/Polybrene/transduction.html",
-      "/protocols/Transfection and Transduction/Polybrene/Retroviral transduction of CD4+map and insertion_Katia.html",
-      "/protocols/Transfection and Transduction/Polybrene/Transduction Polybrene.html"
+      "/protocols/FACS/Misc/Fc block culture.html",
+      "/protocols/FACS/Misc/Fc block culture 2.html",
+      "/protocols/FACS/Misc/GFP:YFP Filters.html"
     ]
   },
   {
-    "listing": "/protocols/Transfection and Transduction/HEK293T and Lentivirus/index.html",
+    "listing": "/protocols/FACS/index.html",
     "items": [
-      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/Lentivirus_Production_and _Transduction.html",
-      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/Mission_shRNA_lentiviral.html",
-      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/lentiviral-packaging.printerview.html",
-      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/Sigma_SHP001.html",
-      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/Lentivirus_Production_and_Transduction.html"
+      "/protocols/FACS/Antibody Titration/index.html",
+      "/protocols/FACS/General FACS protocols/index.html",
+      "/protocols/FACS/Misc/index.html",
+      "/protocols/FACS/facs-panels/index.html",
+      "/protocols/FACS/Learning about Flow Cytometry/index.html"
     ]
   },
   {
-    "listing": "/protocols/histology/index.html",
+    "listing": "/protocols/FACS/General FACS protocols/index.html",
     "items": [
-      "/protocols/histology/FFPE Antibody Staining_ATM.html",
-      "/protocols/histology/Fresh Frozen Fixation and embedding 20260714.html",
-      "/protocols/histology/FFPE working protocol 20260624.html",
-      "/protocols/histology/Hematoxylin and Eosin Staining .html",
-      "/protocols/histology/Histology Troubleshooting.html",
-      "/protocols/histology/Histology Ultimate Protocol-REVISED.html",
-      "/protocols/histology/HISTOLOGY of the GUT_OCT.html",
-      "/protocols/histology/IF Staining Protocol basic.html",
-      "/protocols/histology/IF on frozen tissue_ATM.html",
-      "/protocols/histology/IF_Frozen_BioProtocol.html",
-      "/protocols/histology/Liver embedding_ATM.html",
-      "/protocols/histology/NES 070515 Immunofluorescence staining protocol.html",
-      "/protocols/histology/IF after Xenium on FFPE 2024-03-17 (etr_0IfeqOW1) MRC_postRun_IF_and_HE.html",
-      "/protocols/histology/Preparing mouse joints for histology.html",
-      "/protocols/histology/TMA_Frozen_histology.html",
-      "/protocols/histology/Taking down SI and Liver and embedding in OCT.html",
-      "/protocols/histology/ffpe_embedding.html",
-      "/protocols/histology/Tumor_Interstitial_Fluid.html",
-      "/protocols/histology/Using the cryostat.html",
-      "/protocols/histology/cryosectioning.html",
-      "/protocols/histology/fixation_permeabilization.html",
-      "/protocols/histology/fluorescent protein imaging.html",
-      "/protocols/histology/insitu_tetramer_CD8_Tcells.html"
+      "/protocols/FACS/General FACS protocols/012725 NES - Flow cytometry staining.html",
+      "/protocols/FACS/General FACS protocols/FC2.surface_staining.html",
+      "/protocols/FACS/General FACS protocols/PanelTemplate_Cytek Aurora 5L Test.html",
+      "/protocols/FACS/General FACS protocols/X20 Layout 2.html",
+      "/protocols/FACS/General FACS protocols/Caspase 3_7&7AAD ex vivo staining.html",
+      "/protocols/FACS/General FACS protocols/FC3.intracellular_staining.html",
+      "/protocols/FACS/General FACS protocols/TCR signaling phospho-flow.html",
+      "/protocols/FACS/General FACS protocols/AD060409 pSTAT5 Protocol.html",
+      "/protocols/FACS/General FACS protocols/FC4.TF_buffer_set.html"
     ]
   },
   {
-    "listing": "/protocols/orga/mouse_transfer/index.html",
+    "listing": "/protocols/FACS/Antibody Titration/index.html",
     "items": [
-      "/protocols/orga/mouse_transfer/mouse_order_allen.html",
-      "/protocols/orga/mouse_transfer/Moving mice from NSB to Pac Hall_ATM.html",
-      "/protocols/orga/mouse_transfer/nsb_to_pac_hall.html",
-      "/protocols/orga/mouse_transfer/animal protocol2009.html"
+      "/protocols/FACS/Antibody Titration/Antibody titration.html",
+      "/protocols/FACS/Antibody Titration/FC1.antibody_titration.html"
     ]
   },
   {
-    "listing": "/protocols/orga/Vivarium cage card/index.html",
+    "listing": "/protocols/FACS/Learning about Flow Cytometry/index.html",
     "items": [
-      "/protocols/orga/Vivarium cage card/Cage Card Stickers.html",
-      "/protocols/orga/Vivarium cage card/Imprint for Vivarium Cage Cards.html",
-      "/protocols/orga/Vivarium cage card/NSB blue card 3x5.html",
-      "/protocols/orga/Vivarium cage card/NSB blue card 8.5 x 11.html",
-      "/protocols/orga/Vivarium cage card/NSB canary 8.5x11.html",
-      "/protocols/orga/Vivarium cage card/NSB canary card.html",
-      "/protocols/orga/Vivarium cage card/Pac blue 8.5x11.html",
-      "/protocols/orga/Vivarium cage card/Pac canary card 3x5.html",
-      "/protocols/orga/Vivarium cage card/Pac canary card 8.5 x 11.html",
-      "/protocols/orga/Vivarium cage card/receipt 060921.html"
-    ]
-  },
-  {
-    "listing": "/protocols/orga/IMPORTANT LINKS/index.html",
-    "items": [
-      "/protocols/orga/IMPORTANT LINKS/flow_and_sorting.html",
-      "/protocols/orga/IMPORTANT LINKS/google_docs.html"
-    ]
-  },
-  {
-    "listing": "/protocols/orga/index.html",
-    "items": [
-      "/protocols/orga/IMPORTANT LINKS/index.html",
-      "/protocols/orga/equipment/index.html",
-      "/protocols/orga/mouse_transfer/index.html",
-      "/protocols/orga/Vivarium cage card/index.html"
-    ]
-  },
-  {
-    "listing": "/protocols/Goldrath_Protocols/The Master Folder/index.html",
-    "items": [
-      "/protocols/Goldrath_Protocols/The Master Folder/Andrew/AD081409 Andrews CD3 CD28 protocol.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Andrew/index.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/index.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/ImmGen Cell prep and sorting SOP.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/ImmunohistochemistryProtocol_2.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/MRC/LLB_GutPrep2017.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/recipes.MSE.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/Lymphocyte_Separation_Media.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/MRC/index.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/PCR master mix recipe headings.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/PFA - 16 percent.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/MRC/RNA Isolation from Sorted Cells.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/MRC/RetroProduction_Tcells/index.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/TRAIL PCR.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/aGC reconstitution.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/staining tips.html"
-    ]
-  },
-  {
-    "listing": "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/index.html",
-    "items": [
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/ImmGen Cell prep and sorting SOP.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/ImmunohistochemistryProtocol_2.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/recipes.MSE.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/Lymphocyte_Separation_Media.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/PFA - 16 percent.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/TRAIL PCR.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/staining tips.html"
+      "/protocols/FACS/Learning about Flow Cytometry/Flow_Cytometry_part_I.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Flow_Cytometry_part_II.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/index.html",
+      "/protocols/FACS/Learning about Flow Cytometry/flow_principles.html"
     ]
   },
   {
@@ -189,19 +126,6 @@
     ]
   },
   {
-    "listing": "/protocols/mice/phenotyping/index.html",
-    "items": [
-      "/protocols/mice/phenotyping/Blood phenotyping P14 and OT1 mice.html",
-      "/protocols/mice/phenotyping/Blood prep for genotyping.html",
-      "/protocols/mice/phenotyping/Genotyping OT-I mice by flow cytometry.html",
-      "/protocols/mice/phenotyping/Genotyping P14 mice by flow cytometry.html",
-      "/protocols/mice/phenotyping/PMEL_mice/PMEL_mice.html",
-      "/protocols/mice/phenotyping/PMEL_mice/index.html",
-      "/protocols/mice/phenotyping/Phenotyping of OVA specific  memory  CD8  T cells.html",
-      "/protocols/mice/phenotyping/Qiagen QIAamp® Blood Mini Kit.html"
-    ]
-  },
-  {
     "listing": "/protocols/mice/Before/Tumor/index.html",
     "items": [
       "/protocols/mice/Before/Tumor/04.20.21 Tumor injection protocol.html",
@@ -213,18 +137,22 @@
     ]
   },
   {
-    "listing": "/protocols/mice/During/index.html",
+    "listing": "/protocols/mice/During/Surgery/index.html",
     "items": [
-      "/protocols/mice/During/Bleeding Mice for transduction check_ATM.html",
-      "/protocols/mice/During/LCMV-Cl13 blood phenotyping.html",
-      "/protocols/mice/During/Mouse Saliva Test Protocol (Sjogren's Syndrome Project).html",
-      "/protocols/mice/During/Surgery/Mouse Anesthesia.html",
-      "/protocols/mice/During/Surgery/index.html",
-      "/protocols/mice/During/Treatments/AntiPD1_CTLA4 in vivo blockade in B16-challenged mice.html",
-      "/protocols/mice/During/Treatments/Prep of IL15complexes.html",
-      "/protocols/mice/During/Treatments/Supplementing humanized mice with cytokines.html",
-      "/protocols/mice/During/Treatments/tamoxifen.html",
-      "/protocols/mice/During/Treatments/index.html"
+      "/protocols/mice/During/Surgery/Mouse Anesthesia.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mice/phenotyping/index.html",
+    "items": [
+      "/protocols/mice/phenotyping/Blood phenotyping P14 and OT1 mice.html",
+      "/protocols/mice/phenotyping/Blood prep for genotyping.html",
+      "/protocols/mice/phenotyping/Genotyping OT-I mice by flow cytometry.html",
+      "/protocols/mice/phenotyping/Genotyping P14 mice by flow cytometry.html",
+      "/protocols/mice/phenotyping/PMEL_mice/PMEL_mice.html",
+      "/protocols/mice/phenotyping/PMEL_mice/index.html",
+      "/protocols/mice/phenotyping/Phenotyping of OVA specific  memory  CD8  T cells.html",
+      "/protocols/mice/phenotyping/Qiagen QIAamp® Blood Mini Kit.html"
     ]
   },
   {
@@ -253,71 +181,36 @@
     ]
   },
   {
-    "listing": "/protocols/mice/After/Masopust Gut Prep Protocol/index.html",
+    "listing": "/protocols/t_cells/CD8/index.html",
     "items": [
-      "/protocols/mice/After/Masopust Gut Prep Protocol/GUT Prep Reagents.html",
-      "/protocols/mice/After/Masopust Gut Prep Protocol/Goldrath IEL and LPL Isolation.html",
-      "/protocols/mice/After/Masopust Gut Prep Protocol/LP Isolation (updated April 2012).html"
+      "/protocols/t_cells/CD8/080221 in vitro TRM - Zaph lab, NES optimized.html",
+      "/protocols/t_cells/CD8/trm_in_vitro_differentiation.html"
     ]
   },
   {
-    "listing": "/protocols/mice/index.html",
+    "listing": "/protocols/t_cells/CD4/index.html",
     "items": [
-      "/protocols/mice/Before/index.html",
-      "/protocols/mice/During/index.html",
-      "/protocols/mice/After/index.html",
-      "/protocols/mice/genotyping/index.html",
-      "/protocols/mice/phenotyping/index.html"
+      "/protocols/t_cells/CD4/TH1TH2.html",
+      "/protocols/t_cells/CD4/Th differentiation in vitro.html",
+      "/protocols/t_cells/CD4/Treg isolation.html"
     ]
   },
   {
-    "listing": "/protocols/Mitochondria/index.html",
+    "listing": "/protocols/t_cells/Ex_vivo_Stimulation/index.html",
     "items": [
-      "/protocols/Mitochondria/Bodipy Mitotracker Staining Protocol.html",
-      "/protocols/Mitochondria/CB2.Calcium flux assay.html",
-      "/protocols/Mitochondria/CB3.Seahorse assay.html",
-      "/protocols/Mitochondria/CB4.Mitochondria dyes.html",
-      "/protocols/Mitochondria/CB7.ADP_ADT assay.html",
-      "/protocols/Mitochondria/General Seahorse Protocol.html"
-    ]
-  },
-  {
-    "listing": "/protocols/FACS/General FACS protocols/index.html",
-    "items": [
-      "/protocols/FACS/General FACS protocols/012725 NES - Flow cytometry staining.html",
-      "/protocols/FACS/General FACS protocols/FC2.surface_staining.html",
-      "/protocols/FACS/General FACS protocols/PanelTemplate_Cytek Aurora 5L Test.html",
-      "/protocols/FACS/General FACS protocols/X20 Layout 2.html",
-      "/protocols/FACS/General FACS protocols/Caspase 3_7&7AAD ex vivo staining.html",
-      "/protocols/FACS/General FACS protocols/FC3.intracellular_staining.html",
-      "/protocols/FACS/General FACS protocols/TCR signaling phospho-flow.html",
-      "/protocols/FACS/General FACS protocols/AD060409 pSTAT5 Protocol.html",
-      "/protocols/FACS/General FACS protocols/FC4.TF_buffer_set.html"
-    ]
-  },
-  {
-    "listing": "/protocols/FACS/facs-panels/index.html",
-    "items": [
-      "/protocols/FACS/facs-panels/ot1.html",
-      "/protocols/FACS/facs-panels/mixed_transfer_ametrine.html",
-      "/protocols/FACS/facs-panels/mixed_transfer_gfp.html"
-    ]
-  },
-  {
-    "listing": "/protocols/FACS/Learning about Flow Cytometry/index.html",
-    "items": [
-      "/protocols/FACS/Learning about Flow Cytometry/Flow_Cytometry_part_I.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Flow_Cytometry_part_II.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/index.html",
-      "/protocols/FACS/Learning about Flow Cytometry/flow_principles.html"
-    ]
-  },
-  {
-    "listing": "/protocols/FACS/Misc/index.html",
-    "items": [
-      "/protocols/FACS/Misc/Fc block culture.html",
-      "/protocols/FACS/Misc/Fc block culture 2.html",
-      "/protocols/FACS/Misc/GFP:YFP Filters.html"
+      "/protocols/t_cells/Ex_vivo_Stimulation/ex_vivo_stimulation.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/CB8.Ex vivo restim.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/CD8 isolation and activation.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/CD8 isolation and activation protocol.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/ExvivoPolyfunctionality_Gp33.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/ICS_GP33 peptide restim.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/ICS_OVA peptide restim.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/In vitro N4 altered peptide ligand OT-I stim.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/In vitro OT-I stim.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/Peptide dose response curve.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/Secretome sort and ex vivo stim.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/Stim with ovap.html",
+      "/protocols/t_cells/Ex_vivo_Stimulation/Stimulation of Peripheral T cells with anti.html"
     ]
   },
   {
@@ -350,27 +243,132 @@
     ]
   },
   {
-    "listing": "/protocols/t_cells/Ex_vivo_Stimulation/index.html",
+    "listing": "/protocols/infections/LCMV_CLONE13/index.html",
     "items": [
-      "/protocols/t_cells/Ex_vivo_Stimulation/ex_vivo_stimulation.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/CB8.Ex vivo restim.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/CD8 isolation and activation.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/CD8 isolation and activation protocol.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/ExvivoPolyfunctionality_Gp33.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/ICS_GP33 peptide restim.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/ICS_OVA peptide restim.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/In vitro N4 altered peptide ligand OT-I stim.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/In vitro OT-I stim.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/Peptide dose response curve.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/Secretome sort and ex vivo stim.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/Stim with ovap.html",
-      "/protocols/t_cells/Ex_vivo_Stimulation/Stimulation of Peripheral T cells with anti.html"
+      "/protocols/infections/LCMV_CLONE13/Infection with LCMV CL13.html",
+      "/protocols/infections/LCMV_CLONE13/LCMV CL13 Titer calculator.html",
+      "/protocols/infections/LCMV_CLONE13/LCMV-Cl13 infection.html",
+      "/protocols/infections/LCMV_CLONE13/Propagate LCMV Clone 13.html",
+      "/protocols/infections/LCMV_CLONE13/Tissue and serum collection for viral titer.html"
     ]
   },
   {
-    "listing": "/protocols/bioinformatics/examples/index.html",
+    "listing": "/protocols/infections/lcmv/index.html",
     "items": [
-      "/protocols/bioinformatics/examples/HIC1-and-TRM-score-human-scRNA/index.html"
+      "/protocols/infections/lcmv/CB1.Tissue processing for viral titers.html",
+      "/protocols/infections/lcmv/infection_lcmv_arm.html",
+      "/protocols/infections/lcmv/stock.html"
+    ]
+  },
+  {
+    "listing": "/protocols/infections/vaccinia protocols/index.html",
+    "items": [
+      "/protocols/infections/vaccinia protocols/Extraction of D…cinia Virus.html",
+      "/protocols/infections/vaccinia protocols/Generation of V… CV-1 Cells.html",
+      "/protocols/infections/vaccinia protocols/Vaccinia Stock Production.html",
+      "/protocols/infections/vaccinia protocols/Vaccinia Titration Plaques.html"
+    ]
+  },
+  {
+    "listing": "/protocols/infections/Other/index.html",
+    "items": [
+      "/protocols/infections/Other/growing sphingomonas and pneumococcus.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Mitochondria/index.html",
+    "items": [
+      "/protocols/Mitochondria/Bodipy Mitotracker Staining Protocol.html",
+      "/protocols/Mitochondria/CB2.Calcium flux assay.html",
+      "/protocols/Mitochondria/CB3.Seahorse assay.html",
+      "/protocols/Mitochondria/CB4.Mitochondria dyes.html",
+      "/protocols/Mitochondria/CB7.ADP_ADT assay.html",
+      "/protocols/Mitochondria/General Seahorse Protocol.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/index.html",
+    "items": [
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/ImmGen Cell prep and sorting SOP.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/ImmunohistochemistryProtocol_2.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/recipes.MSE.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/Lymphocyte_Separation_Media.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/PFA - 16 percent.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/TRAIL PCR.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/staining tips.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Goldrath_Protocols/The Master Folder/Andrew/index.html",
+    "items": [
+      "/protocols/Goldrath_Protocols/The Master Folder/Andrew/AD081409 Andrews CD3 CD28 protocol.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Goldrath_Protocols/The Master Folder/index.html",
+    "items": [
+      "/protocols/Goldrath_Protocols/The Master Folder/Andrew/AD081409 Andrews CD3 CD28 protocol.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Andrew/index.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/index.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/ImmGen Cell prep and sorting SOP.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/ImmunohistochemistryProtocol_2.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/MRC/LLB_GutPrep2017.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/recipes.MSE.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/Lymphocyte_Separation_Media.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/MRC/index.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/PCR master mix recipe headings.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/PFA - 16 percent.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/MRC/RNA Isolation from Sorted Cells.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/MRC/RetroProduction_Tcells/index.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/TRAIL PCR.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/aGC reconstitution.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/Eds Histology Protocols/staining tips.html"
+    ]
+  },
+  {
+    "listing": "/protocols/histology/index.html",
+    "items": [
+      "/protocols/histology/FFPE Antibody Staining_ATM.html",
+      "/protocols/histology/Fresh Frozen Fixation and embedding 20260714.html",
+      "/protocols/histology/FFPE working protocol 20260624.html",
+      "/protocols/histology/Hematoxylin and Eosin Staining .html",
+      "/protocols/histology/Histology Troubleshooting.html",
+      "/protocols/histology/Histology Ultimate Protocol-REVISED.html",
+      "/protocols/histology/HISTOLOGY of the GUT_OCT.html",
+      "/protocols/histology/IF Staining Protocol basic.html",
+      "/protocols/histology/IF on frozen tissue_ATM.html",
+      "/protocols/histology/IF_Frozen_BioProtocol.html",
+      "/protocols/histology/Liver embedding_ATM.html",
+      "/protocols/histology/NES 070515 Immunofluorescence staining protocol.html",
+      "/protocols/histology/IF after Xenium on FFPE 2024-03-17 (etr_0IfeqOW1) MRC_postRun_IF_and_HE.html",
+      "/protocols/histology/Preparing mouse joints for histology.html",
+      "/protocols/histology/TMA_Frozen_histology.html",
+      "/protocols/histology/Taking down SI and Liver and embedding in OCT.html",
+      "/protocols/histology/ffpe_embedding.html",
+      "/protocols/histology/Tumor_Interstitial_Fluid.html",
+      "/protocols/histology/Using the cryostat.html",
+      "/protocols/histology/cryosectioning.html",
+      "/protocols/histology/fixation_permeabilization.html",
+      "/protocols/histology/fluorescent protein imaging.html",
+      "/protocols/histology/insitu_tetramer_CD8_Tcells.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Transfection and Transduction/Other cells/index.html",
+    "items": [
+      "/protocols/Transfection and Transduction/Other cells/Fugene 6 mediated transfection of Phoenix cell.html",
+      "/protocols/Transfection and Transduction/Other cells/Spin Transfection.html",
+      "/protocols/Transfection and Transduction/Other cells/ca-p transfection of Phoenix.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Transfection and Transduction/HEK293T and Lentivirus/index.html",
+    "items": [
+      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/Lentivirus_Production_and _Transduction.html",
+      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/Mission_shRNA_lentiviral.html",
+      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/lentiviral-packaging.printerview.html",
+      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/Sigma_SHP001.html",
+      "/protocols/Transfection and Transduction/HEK293T and Lentivirus/Lentivirus_Production_and_Transduction.html"
     ]
   },
   {
@@ -397,68 +395,25 @@
     ]
   },
   {
-    "listing": "/protocols/infections/Other/index.html",
+    "listing": "/protocols/index.html",
     "items": [
-      "/protocols/infections/Other/growing sphingomonas and pneumococcus.html"
-    ]
-  },
-  {
-    "listing": "/protocols/infections/VSV-Ova/index.html",
-    "items": [
-      "/protocols/infections/VSV-Ova/Diallo et al vsv propagation.html",
-      "/protocols/infections/VSV-Ova/VSV-ova titer 092707  (main 2007 VSV-ova lot).html",
-      "/protocols/infections/VSV-Ova/VSV-Ova Infection.html",
-      "/protocols/infections/VSV-Ova/VSV Stock Production.html"
-    ]
-  },
-  {
-    "listing": "/protocols/infections/index.html",
-    "items": [
-      "/protocols/infections/lcmv/index.html",
-      "/protocols/infections/listeria/index.html",
-      "/protocols/infections/VSV-Ova/index.html",
-      "/protocols/infections/LCMV_CLONE13/index.html",
-      "/protocols/infections/Other/index.html",
-      "/protocols/infections/vaccinia protocols/index.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/Cell_Culture/index.html",
-    "items": [
-      "/protocols/mol_bio/Cell_Culture/Hemacytometer.html",
-      "/protocols/mol_bio/Cell_Culture/How to use the hypoxia chamber.html",
-      "/protocols/mol_bio/Cell_Culture/MB2.Mycoplasma_PCR.html",
-      "/protocols/mol_bio/Cell_Culture/MC38_Growth.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/PCR/PCR Master Mix recipes/index.html",
-    "items": [
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Bhlhe40.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Cre.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Cre Reporter.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/E2-2 Conditional.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/E2-2 Reporter.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/E2Aflox.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/ER cre.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/FOXO1.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/HEB KO.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/HEBflox.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/HIF2.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/HIFVHL.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id2flox.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id2flox Alt.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id2flox_current.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id3flox.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id3flox current.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/NKT (va14g).html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/OT-I.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/P14.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/PLZF Cre.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Tbetflox.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/USP1.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Zeb2flox.html",
-      "/protocols/mol_bio/PCR/PCR Master Mix recipes/dLCK Cre.html"
+      "/protocols/bioinformatics/index.html",
+      "/protocols/Crispr Cas9 Electroporation/index.html",
+      "/protocols/Crispr_Design_and_Cloning/index.html",
+      "/protocols/FACS/index.html",
+      "/protocols/General Cloning/index.html",
+      "/protocols/Goldrath_Protocols/index.html",
+      "/protocols/histology/index.html",
+      "/protocols/human/index.html",
+      "/protocols/infections/index.html",
+      "/protocols/mice/index.html",
+      "/protocols/Mitochondria/index.html",
+      "/protocols/mol_bio/index.html",
+      "/protocols/orga/index.html",
+      "/protocols/Pertub_Seq/index.html",
+      "/protocols/recipes/index.html",
+      "/protocols/t_cells/index.html",
+      "/protocols/Transfection and Transduction/index.html"
     ]
   },
   {
@@ -468,103 +423,6 @@
       "/protocols/mol_bio/Cell_Division_and_Proliferation/ctv.html",
       "/protocols/mol_bio/Cell_Division_and_Proliferation/Labeling T cells with CFSE.html",
       "/protocols/mol_bio/Cell_Division_and_Proliferation/Proliferation assay.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/RNA_cDNA_qPCR/index.html",
-    "items": [
-      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/index.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/cDNA/index.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/qPCR/index.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/RNA_cDNA_qPCR/qPCR/index.html",
-    "items": [
-      "/protocols/mol_bio/RNA_cDNA_qPCR/qPCR/Agilent Brilliant II SYBR® Green QPCR Master Mix.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/qPCR/MB3.qPCR.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/western_blot/index.html",
-    "items": [
-      "/protocols/mol_bio/western_blot/091923 Western blot protocol NES.html",
-      "/protocols/mol_bio/western_blot/BCA_assay.html",
-      "/protocols/mol_bio/western_blot/Cell prep for western.html",
-      "/protocols/mol_bio/western_blot/protein_lysis.html",
-      "/protocols/mol_bio/western_blot/run_gel.html",
-      "/protocols/mol_bio/western_blot/WB.html",
-      "/protocols/mol_bio/western_blot/WB-beginner.html",
-      "/protocols/mol_bio/western_blot/buffers.html",
-      "/protocols/mol_bio/western_blot/Western Blot Protocol.html",
-      "/protocols/mol_bio/western_blot/Western blot.html",
-      "/protocols/mol_bio/western_blot/Western2.html",
-      "/protocols/mol_bio/western_blot/Western_blot_diagram.html",
-      "/protocols/mol_bio/western_blot/Western_protocol7-7-06.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/antibody_purification/index.html",
-    "items": [
-      "/protocols/mol_bio/antibody_purification/Antibody purification.html",
-      "/protocols/mol_bio/antibody_purification/Biotinylation of Ab.html"
-    ]
-  },
-  {
-    "listing": "/protocols/Crispr_Design_and_Cloning/index.html",
-    "items": [
-      "/protocols/Crispr_Design_and_Cloning/Primerdesign.html",
-      "/protocols/Crispr_Design_and_Cloning/guide design and sequence.html",
-      "/protocols/Crispr_Design_and_Cloning/MB4.Cloning with HIFI DNA Assembly_KL.html",
-      "/protocols/Crispr_Design_and_Cloning/LsgA Cloning.html",
-      "/protocols/Crispr_Design_and_Cloning/Molecular_Cloning_Workflow.html",
-      "/protocols/Crispr_Design_and_Cloning/Process G blocks_ATM.html",
-      "/protocols/Crispr_Design_and_Cloning/crispr_validation/index.html",
-      "/protocols/Crispr_Design_and_Cloning/Sanger Sequencing Preparation.html",
-      "/protocols/Crispr_Design_and_Cloning/Example_Amplicon_DNA_Files/index.html",
-      "/protocols/Crispr_Design_and_Cloning/Protocol for CRISPR amplicon sequencing 2025-11-06 (etr_PxVJqvYTzT) Custom_low_plex_LsgA_cloning_MRC.html",
-      "/protocols/Crispr_Design_and_Cloning/protocol-for-q5-high-fidelity-2x-master-mix-m0492.html",
-      "/protocols/Crispr_Design_and_Cloning/NucleoBond Xtra Plasmid DNA Purification User Manual.html",
-      "/protocols/Crispr_Design_and_Cloning/nebuilder-hifi-dna-assembly-reaction-protocol.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/index.html",
-    "items": [
-      "/protocols/mol_bio/antibody_purification/index.html",
-      "/protocols/mol_bio/Cut&Run/index.html",
-      "/protocols/mol_bio/Cell_Culture/index.html",
-      "/protocols/mol_bio/Cell_Division_and_Proliferation/index.html",
-      "/protocols/mol_bio/Metabolism/index.html",
-      "/protocols/mol_bio/PCR/index.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/index.html",
-      "/protocols/mol_bio/western_blot/index.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/Metabolism/index.html",
-    "items": [
-      "/protocols/mol_bio/Metabolism/Cholesterol_Amplex.html",
-      "/protocols/mol_bio/Metabolism/Cholesterol_extraction_Sigma.html",
-      "/protocols/mol_bio/Metabolism/FilipinIII_stain.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/RNA_cDNA_qPCR/cDNA/index.html",
-    "items": [
-      "/protocols/mol_bio/RNA_cDNA_qPCR/cDNA/Fisher High Capacity cDNA Reverse Transcription Kit.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/cDNA/cDNA.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/index.html",
-    "items": [
-      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/Hot first strand for probing arrays from cRNA.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/Qiagen RNeasy® Mini Kit.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/RNA_isolation_tissue.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/RNA extraction & cDNA synthesis & RT-qPCR from CD8.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/RNA extraction using Trizol.html",
-      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/RNA_isolation.html"
     ]
   },
   {
@@ -612,182 +470,53 @@
     ]
   },
   {
-    "listing": "/protocols/infections/vaccinia protocols/index.html",
+    "listing": "/protocols/mol_bio/Metabolism/index.html",
     "items": [
-      "/protocols/infections/vaccinia protocols/Extraction of D…cinia Virus.html",
-      "/protocols/infections/vaccinia protocols/Generation of V… CV-1 Cells.html",
-      "/protocols/infections/vaccinia protocols/Vaccinia Stock Production.html",
-      "/protocols/infections/vaccinia protocols/Vaccinia Titration Plaques.html"
+      "/protocols/mol_bio/Metabolism/Cholesterol_Amplex.html",
+      "/protocols/mol_bio/Metabolism/Cholesterol_extraction_Sigma.html",
+      "/protocols/mol_bio/Metabolism/FilipinIII_stain.html"
     ]
   },
   {
-    "listing": "/protocols/infections/listeria/index.html",
+    "listing": "/protocols/mol_bio/RNA_cDNA_qPCR/cDNA/index.html",
     "items": [
-      "/protocols/infections/listeria/infection.html",
-      "/protocols/infections/listeria/AD091009 WT listeria.html",
-      "/protocols/infections/listeria/Determining Bacterial Burden.html",
-      "/protocols/infections/listeria/growing_a_stock.html",
-      "/protocols/infections/listeria/Infection with LMGP33.html",
-      "/protocols/infections/listeria/Listeria production.html",
-      "/protocols/infections/listeria/Listeria production-KPC.html",
-      "/protocols/infections/listeria/Listeria_InIAmutant_for_oral_infection.html"
+      "/protocols/mol_bio/RNA_cDNA_qPCR/cDNA/Fisher High Capacity cDNA Reverse Transcription Kit.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/cDNA/cDNA.html"
     ]
   },
   {
-    "listing": "/protocols/infections/lcmv/index.html",
+    "listing": "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/index.html",
     "items": [
-      "/protocols/infections/lcmv/CB1.Tissue processing for viral titers.html",
-      "/protocols/infections/lcmv/infection_lcmv_arm.html",
-      "/protocols/infections/lcmv/stock.html"
+      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/Hot first strand for probing arrays from cRNA.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/Qiagen RNeasy® Mini Kit.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/RNA_isolation_tissue.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/RNA extraction & cDNA synthesis & RT-qPCR from CD8.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/RNA extraction using Trizol.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/RNA_isolation.html"
     ]
   },
   {
-    "listing": "/protocols/infections/LCMV_CLONE13/index.html",
+    "listing": "/protocols/mol_bio/RNA_cDNA_qPCR/index.html",
     "items": [
-      "/protocols/infections/LCMV_CLONE13/Infection with LCMV CL13.html",
-      "/protocols/infections/LCMV_CLONE13/LCMV CL13 Titer calculator.html",
-      "/protocols/infections/LCMV_CLONE13/LCMV-Cl13 infection.html",
-      "/protocols/infections/LCMV_CLONE13/Propagate LCMV Clone 13.html",
-      "/protocols/infections/LCMV_CLONE13/Tissue and serum collection for viral titer.html"
+      "/protocols/mol_bio/RNA_cDNA_qPCR/RNA/index.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/cDNA/index.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/qPCR/index.html"
     ]
   },
   {
-    "listing": "/protocols/bioinformatics/scenic/index.html",
+    "listing": "/protocols/mol_bio/RNA_cDNA_qPCR/qPCR/index.html",
     "items": [
-      "/protocols/bioinformatics/scenic/01_setup_conda_env.html",
-      "/protocols/bioinformatics/scenic/02_prepare_input/index.html",
-      "/protocols/bioinformatics/scenic/03_run_pySCENIC/index.html",
-      "/protocols/bioinformatics/scenic/04_downstream_analysis/index.html"
+      "/protocols/mol_bio/RNA_cDNA_qPCR/qPCR/Agilent Brilliant II SYBR® Green QPCR Master Mix.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/qPCR/MB3.qPCR.html"
     ]
   },
   {
-    "listing": "/protocols/t_cells/CD8/index.html",
+    "listing": "/protocols/orga/index.html",
     "items": [
-      "/protocols/t_cells/CD8/080221 in vitro TRM - Zaph lab, NES optimized.html",
-      "/protocols/t_cells/CD8/trm_in_vitro_differentiation.html"
-    ]
-  },
-  {
-    "listing": "/protocols/t_cells/CD4/index.html",
-    "items": [
-      "/protocols/t_cells/CD4/TH1TH2.html",
-      "/protocols/t_cells/CD4/Th differentiation in vitro.html",
-      "/protocols/t_cells/CD4/Treg isolation.html"
-    ]
-  },
-  {
-    "listing": "/protocols/FACS/index.html",
-    "items": [
-      "/protocols/FACS/Antibody Titration/index.html",
-      "/protocols/FACS/General FACS protocols/index.html",
-      "/protocols/FACS/Misc/index.html",
-      "/protocols/FACS/facs-panels/index.html",
-      "/protocols/FACS/Learning about Flow Cytometry/index.html"
-    ]
-  },
-  {
-    "listing": "/protocols/FACS/Learning about Flow Cytometry/Spectral course/index.html",
-    "items": [
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/2022.11.07 - Panel Design Exercise 2022.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/2022.11.07 - Unique Fluorochromes Homework Assignment.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/2023.02.23-US&APAC-Introduction-to-Spectral-Cytometry-Aurora-and-Northern-Lights.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/Exercise 4B.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/Exercise 4B copy.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/Introduction to Spectral Cytometry_Aurora_NorthernLights_AuroraCS_v3052024.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/N9-20017 Rev B_5L UVVBYGR Fluorochrome Guideline.html",
-      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/Spectral Cytometry Training Resources & Tools - Day 3.html"
-    ]
-  },
-  {
-    "listing": "/protocols/FACS/Antibody Titration/index.html",
-    "items": [
-      "/protocols/FACS/Antibody Titration/Antibody titration.html",
-      "/protocols/FACS/Antibody Titration/FC1.antibody_titration.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mice/During/Treatments/index.html",
-    "items": [
-      "/protocols/mice/During/Treatments/AntiPD1_CTLA4 in vivo blockade in B16-challenged mice.html",
-      "/protocols/mice/During/Treatments/Prep of IL15complexes.html",
-      "/protocols/mice/During/Treatments/Supplementing humanized mice with cytokines.html",
-      "/protocols/mice/During/Treatments/tamoxifen.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mice/During/Surgery/index.html",
-    "items": [
-      "/protocols/mice/During/Surgery/Mouse Anesthesia.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mice/Before/index.html",
-    "items": [
-      "/protocols/mice/Before/Fetal Liver Chimeras.html",
-      "/protocols/mice/Before/Making bone marrow chimeras.html",
-      "/protocols/mice/Before/Mixed ACT Calculations.html",
-      "/protocols/mice/Before/P14 isolation from blood for adoptive transfer.html",
-      "/protocols/mice/Before/mix_calculation.html",
-      "/protocols/mice/Before/Tumor/04.20.21 Tumor injection protocol.html",
-      "/protocols/mice/Before/Tumor/072226 in vitro tumor growth and injection protocol.html",
-      "/protocols/mice/Before/Tumor/B16 Cancer cell culture and injection.html",
-      "/protocols/mice/Before/Tumor/CRC_Caecum_orthotopic_Materials.html",
-      "/protocols/mice/Before/Tumor/Caecum_orthotopic_protocol_MRC.html",
-      "/protocols/mice/Before/Tumor/Protocol_Caecum_Orthotopic_MRC.html"
-    ]
-  },
-  {
-    "listing": "/protocols/mice/phenotyping/PMEL_mice/index.html",
-    "items": [
-      "/protocols/mice/phenotyping/PMEL_mice/PMEL_mice.html"
-    ]
-  },
-  {
-    "listing": "/protocols/Goldrath_Protocols/The Master Folder/MRC/index.html",
-    "items": [
-      "/protocols/mice/Before/Tumor/CRC_Caecum_orthotopic_Materials.html",
-      "/protocols/mice/Before/Tumor/Caecum_orthotopic_protocol_MRC.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/MRC/LLB_GutPrep2017.html",
-      "/protocols/mice/Before/Tumor/Protocol_Caecum_Orthotopic_MRC.html",
-      "/protocols/Goldrath_Protocols/The Master Folder/MRC/RNA Isolation from Sorted Cells.html"
-    ]
-  },
-  {
-    "listing": "/protocols/Goldrath_Protocols/The Master Folder/Andrew/index.html",
-    "items": [
-      "/protocols/Goldrath_Protocols/The Master Folder/Andrew/AD081409 Andrews CD3 CD28 protocol.html"
-    ]
-  },
-  {
-    "listing": "/protocols/Goldrath_Protocols/Old_Protocols/index.html",
-    "items": [
-      "/protocols/Goldrath_Protocols/Old_Protocols/Cell culture.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/IFNgamma in vitro - Mindy.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Isolate spleenocytes.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Precipitation of RNA.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/RNA extraction with Trizol.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Setting up PCR.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Southern Protocol JK.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Staining Blood.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Streptavidin microbeads protocol.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/zd_In vitro IFN_OVAp_PMA.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/zd_Purification.html"
-    ]
-  },
-  {
-    "listing": "/protocols/Goldrath_Protocols/index.html",
-    "items": [
-      "/protocols/Goldrath_Protocols/Old_Protocols/Cell culture.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/IFNgamma in vitro - Mindy.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Isolate spleenocytes.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Precipitation of RNA.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/RNA extraction with Trizol.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Setting up PCR.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Southern Protocol JK.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Staining Blood.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/Streptavidin microbeads protocol.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/zd_In vitro IFN_OVAp_PMA.html",
-      "/protocols/Goldrath_Protocols/Old_Protocols/zd_Purification.html"
+      "/protocols/orga/IMPORTANT LINKS/index.html",
+      "/protocols/orga/equipment/index.html",
+      "/protocols/orga/mouse_transfer/index.html",
+      "/protocols/orga/Vivarium cage card/index.html"
     ]
   },
   {
@@ -802,29 +531,156 @@
     ]
   },
   {
-    "listing": "/protocols/Transfection and Transduction/Other cells/index.html",
+    "listing": "/protocols/orga/IMPORTANT LINKS/index.html",
     "items": [
-      "/protocols/Transfection and Transduction/Other cells/Fugene 6 mediated transfection of Phoenix cell.html",
-      "/protocols/Transfection and Transduction/Other cells/Spin Transfection.html",
-      "/protocols/Transfection and Transduction/Other cells/ca-p transfection of Phoenix.html"
+      "/protocols/orga/IMPORTANT LINKS/flow_and_sorting.html",
+      "/protocols/orga/IMPORTANT LINKS/google_docs.html"
     ]
   },
   {
-    "listing": "/protocols/General Cloning/MB1.plasmid_production/index.html",
+    "listing": "/protocols/orga/mouse_transfer/index.html",
     "items": [
-      "/protocols/General Cloning/MB1.plasmid_production/Addgene_ Protocol - How to Inoculate a Bacterial Culture.html",
-      "/protocols/General Cloning/MB1.plasmid_production/Addgene_ Protocol - How to Streak a Plate.html"
+      "/protocols/orga/mouse_transfer/mouse_order_allen.html",
+      "/protocols/orga/mouse_transfer/Moving mice from NSB to Pac Hall_ATM.html",
+      "/protocols/orga/mouse_transfer/nsb_to_pac_hall.html",
+      "/protocols/orga/mouse_transfer/animal protocol2009.html"
     ]
   },
   {
-    "listing": "/protocols/recipes/index.html",
+    "listing": "/protocols/orga/Vivarium cage card/index.html",
     "items": [
-      "/protocols/recipes/Cell_Culture_Media/index.html",
-      "/protocols/recipes/Cell_Culture_Media/030221 Cell culture media recipies.html",
-      "/protocols/recipes/Cell_Culture_Media/cell_culture_media.html",
-      "/protocols/recipes/Cell_Culture_Media/R10 Recipe.html",
-      "/protocols/recipes/takedown_media.html",
-      "/protocols/recipes/macs_buffer.html"
+      "/protocols/orga/Vivarium cage card/Cage Card Stickers.html",
+      "/protocols/orga/Vivarium cage card/Imprint for Vivarium Cage Cards.html",
+      "/protocols/orga/Vivarium cage card/NSB blue card 3x5.html",
+      "/protocols/orga/Vivarium cage card/NSB blue card 8.5 x 11.html",
+      "/protocols/orga/Vivarium cage card/NSB canary 8.5x11.html",
+      "/protocols/orga/Vivarium cage card/NSB canary card.html",
+      "/protocols/orga/Vivarium cage card/Pac blue 8.5x11.html",
+      "/protocols/orga/Vivarium cage card/Pac canary card 3x5.html",
+      "/protocols/orga/Vivarium cage card/Pac canary card 8.5 x 11.html",
+      "/protocols/orga/Vivarium cage card/receipt 060921.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mol_bio/western_blot/index.html",
+    "items": [
+      "/protocols/mol_bio/western_blot/091923 Western blot protocol NES.html",
+      "/protocols/mol_bio/western_blot/BCA_assay.html",
+      "/protocols/mol_bio/western_blot/Cell prep for western.html",
+      "/protocols/mol_bio/western_blot/protein_lysis.html",
+      "/protocols/mol_bio/western_blot/run_gel.html",
+      "/protocols/mol_bio/western_blot/WB.html",
+      "/protocols/mol_bio/western_blot/WB-beginner.html",
+      "/protocols/mol_bio/western_blot/buffers.html",
+      "/protocols/mol_bio/western_blot/Western Blot Protocol.html",
+      "/protocols/mol_bio/western_blot/Western blot.html",
+      "/protocols/mol_bio/western_blot/Western2.html",
+      "/protocols/mol_bio/western_blot/Western_blot_diagram.html",
+      "/protocols/mol_bio/western_blot/Western_protocol7-7-06.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mol_bio/PCR/PCR Master Mix recipes/index.html",
+    "items": [
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Bhlhe40.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Cre.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Cre Reporter.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/E2-2 Conditional.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/E2-2 Reporter.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/E2Aflox.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/ER cre.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/FOXO1.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/HEB KO.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/HEBflox.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/HIF2.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/HIFVHL.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id2flox.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id2flox Alt.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id2flox_current.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id3flox.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Id3flox current.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/NKT (va14g).html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/OT-I.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/P14.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/PLZF Cre.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Tbetflox.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/USP1.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/Zeb2flox.html",
+      "/protocols/mol_bio/PCR/PCR Master Mix recipes/dLCK Cre.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mol_bio/index.html",
+    "items": [
+      "/protocols/mol_bio/antibody_purification/index.html",
+      "/protocols/mol_bio/Cut&Run/index.html",
+      "/protocols/mol_bio/Cell_Culture/index.html",
+      "/protocols/mol_bio/Cell_Division_and_Proliferation/index.html",
+      "/protocols/mol_bio/Metabolism/index.html",
+      "/protocols/mol_bio/PCR/index.html",
+      "/protocols/mol_bio/RNA_cDNA_qPCR/index.html",
+      "/protocols/mol_bio/western_blot/index.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mol_bio/Cell_Culture/index.html",
+    "items": [
+      "/protocols/mol_bio/Cell_Culture/Hemacytometer.html",
+      "/protocols/mol_bio/Cell_Culture/How to use the hypoxia chamber.html",
+      "/protocols/mol_bio/Cell_Culture/MB2.Mycoplasma_PCR.html",
+      "/protocols/mol_bio/Cell_Culture/MC38_Growth.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mol_bio/antibody_purification/index.html",
+    "items": [
+      "/protocols/mol_bio/antibody_purification/Antibody purification.html",
+      "/protocols/mol_bio/antibody_purification/Biotinylation of Ab.html"
+    ]
+  },
+  {
+    "listing": "/protocols/bioinformatics/examples/index.html",
+    "items": [
+      "/protocols/bioinformatics/examples/HIC1-and-TRM-score-human-scRNA/index.html"
+    ]
+  },
+  {
+    "listing": "/protocols/bioinformatics/scenic/index.html",
+    "items": [
+      "/protocols/bioinformatics/scenic/01_setup_conda_env.html",
+      "/protocols/bioinformatics/scenic/02_prepare_input/index.html",
+      "/protocols/bioinformatics/scenic/03_run_pySCENIC/index.html",
+      "/protocols/bioinformatics/scenic/04_downstream_analysis/index.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Transfection and Transduction/Retronectin/index.html",
+    "items": [
+      "/protocols/Transfection and Transduction/Retronectin/NES 042924 CD8 T cell transduction and double transduction.html",
+      "/protocols/Transfection and Transduction/Retronectin/Transduction - High Quality.html",
+      "/protocols/Transfection and Transduction/Retronectin/Transduction using retro.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Transfection and Transduction/Plat_E/index.html",
+    "items": [
+      "/protocols/Transfection and Transduction/Plat_E/NES 042924 CD8 T cell transduction and double transduction.html",
+      "/protocols/Transfection and Transduction/Plat_E/Plating PlatE from frozen 2025-04-17_ATM.html",
+      "/protocols/Transfection and Transduction/Plat_E/RetroProduction_Immunity.html",
+      "/protocols/Transfection and Transduction/Plat_E/Mirus.html",
+      "/protocols/Transfection and Transduction/Plat_E/Transfection.html",
+      "/protocols/Transfection and Transduction/Plat_E/Transfection Protocol.html",
+      "/protocols/Transfection and Transduction/Plat_E/Virus production in 10 cm - PlatE.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Transfection and Transduction/Polybrene/index.html",
+    "items": [
+      "/protocols/Transfection and Transduction/Polybrene/Polybrene_Spinfection.html",
+      "/protocols/Transfection and Transduction/Polybrene/Reporter-gene transduction of P14 into LCMV Armstrong infected mice for tissue embedding.html",
+      "/protocols/Transfection and Transduction/Polybrene/transduction.html",
+      "/protocols/Transfection and Transduction/Polybrene/Retroviral transduction of CD4+map and insertion_Katia.html",
+      "/protocols/Transfection and Transduction/Polybrene/Transduction Polybrene.html"
     ]
   },
   {
@@ -837,48 +693,14 @@
     ]
   },
   {
-    "listing": "/protocols/Crispr Cas9 Electroporation/Lonza/index.html",
+    "listing": "/protocols/recipes/index.html",
     "items": [
-      "/protocols/Crispr Cas9 Electroporation/Lonza/041223 CRISPRCas9 KO in primary T cells for in vivo transfer with Lonza NES - pooled guides.html",
-      "/protocols/Crispr Cas9 Electroporation/Lonza/062923 CRISPRCas9 KO in primary T cells for in vivo transfer with Lonza - single guides.html",
-      "/protocols/Crispr Cas9 Electroporation/Lonza/CB6.CRISPRCas9 KO.html",
-      "/protocols/Crispr Cas9 Electroporation/Lonza/Cas9 Nucleofection_ATM.html",
-      "/protocols/Crispr Cas9 Electroporation/Lonza/Electroporation of activated CD8.html",
-      "/protocols/Crispr Cas9 Electroporation/Lonza/Jurkat electroporation.html"
-    ]
-  },
-  {
-    "listing": "/protocols/Crispr Cas9 Electroporation/Neon/index.html",
-    "items": [
-      "/protocols/Crispr Cas9 Electroporation/Neon/Cas9_RNP_electroporation.html",
-      "/protocols/Crispr Cas9 Electroporation/Neon/MAN0017851_CRISPR_Cas9_T_cell_gene_editing_using_Neon_UB.html",
-      "/protocols/Crispr Cas9 Electroporation/Neon/Neon_Cas9_RNP.html",
-      "/protocols/Crispr Cas9 Electroporation/Neon/Neon_Electroporation_466243.full.html",
-      "/protocols/Crispr Cas9 Electroporation/Neon/RNP_Electroporation_Protocol_GoldrathLab.html",
-      "/protocols/Crispr Cas9 Electroporation/Neon/neon_device_man.html",
-      "/protocols/Crispr Cas9 Electroporation/Neon/neon_device_qrc.html"
-    ]
-  },
-  {
-    "listing": "/protocols/index.html",
-    "items": [
-      "/protocols/bioinformatics/index.html",
-      "/protocols/Crispr Cas9 Electroporation/index.html",
-      "/protocols/Crispr_Design_and_Cloning/index.html",
-      "/protocols/FACS/index.html",
-      "/protocols/General Cloning/index.html",
-      "/protocols/Goldrath_Protocols/index.html",
-      "/protocols/histology/index.html",
-      "/protocols/human/index.html",
-      "/protocols/infections/index.html",
-      "/protocols/mice/index.html",
-      "/protocols/Mitochondria/index.html",
-      "/protocols/mol_bio/index.html",
-      "/protocols/orga/index.html",
-      "/protocols/Pertub_Seq/index.html",
-      "/protocols/recipes/index.html",
-      "/protocols/t_cells/index.html",
-      "/protocols/Transfection and Transduction/index.html"
+      "/protocols/recipes/Cell_Culture_Media/index.html",
+      "/protocols/recipes/Cell_Culture_Media/030221 Cell culture media recipies.html",
+      "/protocols/recipes/Cell_Culture_Media/cell_culture_media.html",
+      "/protocols/recipes/Cell_Culture_Media/R10 Recipe.html",
+      "/protocols/recipes/takedown_media.html",
+      "/protocols/recipes/macs_buffer.html"
     ]
   },
   {
@@ -901,14 +723,192 @@
     ]
   },
   {
-    "listing": "/protocols/Pertub_Seq/index.html",
+    "listing": "/protocols/Goldrath_Protocols/index.html",
     "items": [
-      "/protocols/Pertub_Seq/10X_planning_guide.html",
-      "/protocols/Pertub_Seq/MB6.Perturb-seq/10X_protocol.html",
-      "/protocols/Pertub_Seq/MB5.NextGEMSingleCell5_v2_CellSurfaceProtein_RevA.html",
-      "/protocols/Pertub_Seq/MB6.Perturb-seq/index.html",
-      "/protocols/Pertub_Seq/MB6.Perturb-seq/Perturb-seq_ High throughput functional genomics at single cell resolution - 10x Genomics.html",
-      "/protocols/Pertub_Seq/sgRNA_Viral_transduction_Wei_2019.html"
+      "/protocols/Goldrath_Protocols/Old_Protocols/Cell culture.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/IFNgamma in vitro - Mindy.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Isolate spleenocytes.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Precipitation of RNA.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/RNA extraction with Trizol.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Setting up PCR.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Southern Protocol JK.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Staining Blood.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Streptavidin microbeads protocol.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/zd_In vitro IFN_OVAp_PMA.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/zd_Purification.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Goldrath_Protocols/The Master Folder/MRC/index.html",
+    "items": [
+      "/protocols/mice/Before/Tumor/CRC_Caecum_orthotopic_Materials.html",
+      "/protocols/mice/Before/Tumor/Caecum_orthotopic_protocol_MRC.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/MRC/LLB_GutPrep2017.html",
+      "/protocols/mice/Before/Tumor/Protocol_Caecum_Orthotopic_MRC.html",
+      "/protocols/Goldrath_Protocols/The Master Folder/MRC/RNA Isolation from Sorted Cells.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Goldrath_Protocols/Old_Protocols/index.html",
+    "items": [
+      "/protocols/Goldrath_Protocols/Old_Protocols/Cell culture.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/IFNgamma in vitro - Mindy.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Isolate spleenocytes.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Precipitation of RNA.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/RNA extraction with Trizol.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Setting up PCR.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Southern Protocol JK.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Staining Blood.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/Streptavidin microbeads protocol.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/zd_In vitro IFN_OVAp_PMA.html",
+      "/protocols/Goldrath_Protocols/Old_Protocols/zd_Purification.html"
+    ]
+  },
+  {
+    "listing": "/protocols/infections/index.html",
+    "items": [
+      "/protocols/infections/lcmv/index.html",
+      "/protocols/infections/listeria/index.html",
+      "/protocols/infections/VSV-Ova/index.html",
+      "/protocols/infections/LCMV_CLONE13/index.html",
+      "/protocols/infections/Other/index.html",
+      "/protocols/infections/vaccinia protocols/index.html"
+    ]
+  },
+  {
+    "listing": "/protocols/infections/listeria/index.html",
+    "items": [
+      "/protocols/infections/listeria/infection.html",
+      "/protocols/infections/listeria/AD091009 WT listeria.html",
+      "/protocols/infections/listeria/Determining Bacterial Burden.html",
+      "/protocols/infections/listeria/growing_a_stock.html",
+      "/protocols/infections/listeria/Infection with LMGP33.html",
+      "/protocols/infections/listeria/Listeria production.html",
+      "/protocols/infections/listeria/Listeria production-KPC.html",
+      "/protocols/infections/listeria/Listeria_InIAmutant_for_oral_infection.html"
+    ]
+  },
+  {
+    "listing": "/protocols/infections/VSV-Ova/index.html",
+    "items": [
+      "/protocols/infections/VSV-Ova/Diallo et al vsv propagation.html",
+      "/protocols/infections/VSV-Ova/VSV-ova titer 092707  (main 2007 VSV-ova lot).html",
+      "/protocols/infections/VSV-Ova/VSV-Ova Infection.html",
+      "/protocols/infections/VSV-Ova/VSV Stock Production.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mice/After/Masopust Gut Prep Protocol/index.html",
+    "items": [
+      "/protocols/mice/After/Masopust Gut Prep Protocol/GUT Prep Reagents.html",
+      "/protocols/mice/After/Masopust Gut Prep Protocol/Goldrath IEL and LPL Isolation.html",
+      "/protocols/mice/After/Masopust Gut Prep Protocol/LP Isolation (updated April 2012).html"
+    ]
+  },
+  {
+    "listing": "/protocols/mice/phenotyping/PMEL_mice/index.html",
+    "items": [
+      "/protocols/mice/phenotyping/PMEL_mice/PMEL_mice.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mice/During/index.html",
+    "items": [
+      "/protocols/mice/During/Bleeding Mice for transduction check_ATM.html",
+      "/protocols/mice/During/LCMV-Cl13 blood phenotyping.html",
+      "/protocols/mice/During/Mouse Saliva Test Protocol (Sjogren's Syndrome Project).html",
+      "/protocols/mice/During/Surgery/Mouse Anesthesia.html",
+      "/protocols/mice/During/Surgery/index.html",
+      "/protocols/mice/During/Treatments/AntiPD1_CTLA4 in vivo blockade in B16-challenged mice.html",
+      "/protocols/mice/During/Treatments/Prep of IL15complexes.html",
+      "/protocols/mice/During/Treatments/Supplementing humanized mice with cytokines.html",
+      "/protocols/mice/During/Treatments/tamoxifen.html",
+      "/protocols/mice/During/Treatments/index.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mice/During/Treatments/index.html",
+    "items": [
+      "/protocols/mice/During/Treatments/AntiPD1_CTLA4 in vivo blockade in B16-challenged mice.html",
+      "/protocols/mice/During/Treatments/Prep of IL15complexes.html",
+      "/protocols/mice/During/Treatments/Supplementing humanized mice with cytokines.html",
+      "/protocols/mice/During/Treatments/tamoxifen.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mice/Before/index.html",
+    "items": [
+      "/protocols/mice/Before/Fetal Liver Chimeras.html",
+      "/protocols/mice/Before/Making bone marrow chimeras.html",
+      "/protocols/mice/Before/Mixed ACT Calculations.html",
+      "/protocols/mice/Before/P14 isolation from blood for adoptive transfer.html",
+      "/protocols/mice/Before/mix_calculation.html",
+      "/protocols/mice/Before/Tumor/04.20.21 Tumor injection protocol.html",
+      "/protocols/mice/Before/Tumor/072226 in vitro tumor growth and injection protocol.html",
+      "/protocols/mice/Before/Tumor/B16 Cancer cell culture and injection.html",
+      "/protocols/mice/Before/Tumor/CRC_Caecum_orthotopic_Materials.html",
+      "/protocols/mice/Before/Tumor/Caecum_orthotopic_protocol_MRC.html",
+      "/protocols/mice/Before/Tumor/Protocol_Caecum_Orthotopic_MRC.html"
+    ]
+  },
+  {
+    "listing": "/protocols/mice/index.html",
+    "items": [
+      "/protocols/mice/Before/index.html",
+      "/protocols/mice/During/index.html",
+      "/protocols/mice/After/index.html",
+      "/protocols/mice/genotyping/index.html",
+      "/protocols/mice/phenotyping/index.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Crispr_Design_and_Cloning/index.html",
+    "items": [
+      "/protocols/Crispr_Design_and_Cloning/Primerdesign.html",
+      "/protocols/Crispr_Design_and_Cloning/guide design and sequence.html",
+      "/protocols/Crispr_Design_and_Cloning/MB4.Cloning with HIFI DNA Assembly_KL.html",
+      "/protocols/Crispr_Design_and_Cloning/LsgA Cloning.html",
+      "/protocols/Crispr_Design_and_Cloning/Molecular_Cloning_Workflow.html",
+      "/protocols/Crispr_Design_and_Cloning/Process G blocks_ATM.html",
+      "/protocols/Crispr_Design_and_Cloning/crispr_validation/index.html",
+      "/protocols/Crispr_Design_and_Cloning/Sanger Sequencing Preparation.html",
+      "/protocols/Crispr_Design_and_Cloning/Example_Amplicon_DNA_Files/index.html",
+      "/protocols/Crispr_Design_and_Cloning/Protocol for CRISPR amplicon sequencing 2025-11-06 (etr_PxVJqvYTzT) Custom_low_plex_LsgA_cloning_MRC.html",
+      "/protocols/Crispr_Design_and_Cloning/protocol-for-q5-high-fidelity-2x-master-mix-m0492.html",
+      "/protocols/Crispr_Design_and_Cloning/NucleoBond Xtra Plasmid DNA Purification User Manual.html",
+      "/protocols/Crispr_Design_and_Cloning/nebuilder-hifi-dna-assembly-reaction-protocol.html"
+    ]
+  },
+  {
+    "listing": "/protocols/FACS/Learning about Flow Cytometry/Spectral course/index.html",
+    "items": [
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/2022.11.07 - Panel Design Exercise 2022.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/2022.11.07 - Unique Fluorochromes Homework Assignment.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/2023.02.23-US&APAC-Introduction-to-Spectral-Cytometry-Aurora-and-Northern-Lights.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/Exercise 4B.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/Exercise 4B copy.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/Introduction to Spectral Cytometry_Aurora_NorthernLights_AuroraCS_v3052024.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/N9-20017 Rev B_5L UVVBYGR Fluorochrome Guideline.html",
+      "/protocols/FACS/Learning about Flow Cytometry/Spectral course/Spectral Cytometry Training Resources & Tools - Day 3.html"
+    ]
+  },
+  {
+    "listing": "/protocols/FACS/facs-panels/index.html",
+    "items": [
+      "/protocols/FACS/facs-panels/ot1.html",
+      "/protocols/FACS/facs-panels/mixed_transfer_ametrine.html",
+      "/protocols/FACS/facs-panels/mixed_transfer_gfp.html"
+    ]
+  },
+  {
+    "listing": "/protocols/Crispr Cas9 Electroporation/Lonza/index.html",
+    "items": [
+      "/protocols/Crispr Cas9 Electroporation/Lonza/041223 CRISPRCas9 KO in primary T cells for in vivo transfer with Lonza NES - pooled guides.html",
+      "/protocols/Crispr Cas9 Electroporation/Lonza/062923 CRISPRCas9 KO in primary T cells for in vivo transfer with Lonza - single guides.html",
+      "/protocols/Crispr Cas9 Electroporation/Lonza/CB6.CRISPRCas9 KO.html",
+      "/protocols/Crispr Cas9 Electroporation/Lonza/Cas9 Nucleofection_ATM.html",
+      "/protocols/Crispr Cas9 Electroporation/Lonza/Electroporation of activated CD8.html",
+      "/protocols/Crispr Cas9 Electroporation/Lonza/Jurkat electroporation.html"
     ]
   }
 ]

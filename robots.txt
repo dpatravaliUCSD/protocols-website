@@ -1,1 +1,1 @@
-Sitemap: https://kpc002.github.io/protocols-website/sitemap.xml
+Sitemap: https://protocols-website.pages.dev/sitemap.xml
