@@ -7,7 +7,7 @@ project:
 
 website:
   title: "Goldrath Protocols"
-  site-url: https://kpc002.github.io/protocols-website
+  site-url: https://protocols-website.pages.dev/
   twitter-card: true
   page-navigation: true
   repo-url: https://github.com/kpc002/protocols-website

@@ -28,6 +28,9 @@ jobs:
         with:
           path: .
 
+      - name: Add shared-password protection
+        run: cp scripts/cloudflare-worker.js _site/_worker.js
+
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
         with:
