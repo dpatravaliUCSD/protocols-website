@@ -13,7 +13,7 @@ These changes are present locally. A successful push, Cloudflare deployment, and
 
 ## How shared-password protection works
 
-Every visitor uses the username `protocols` and the same shared password. The browser displays its built-in username/password prompt; email codes and individual Cloudflare Access accounts are not required for this approach.
+Every visitor uses the username `Goldrath Lab` (case-sensitive, including the space) and the same shared password. The browser displays its built-in username/password prompt; email codes and individual Cloudflare Access accounts are not required for this approach.
 
 `scripts/cloudflare-worker.js` is the source file. The deployed `_worker.js` is a Cloudflare Pages Function in advanced mode, which handles requests before forwarding authorized requests to `env.ASSETS.fetch(request)`.
 
@@ -103,7 +103,7 @@ Replace `EXACT_PROJECT_NAME` with the name returned by the project list, then en
 
 - Set **Settings > Runtime > Fail open / closed** to **Fail closed**, so exhausting the Functions allowance does not expose static files without authentication.
 - Verify that the production deployment includes `_worker.js` and uses `SITE_PASSWORD`.
-- Test in a private browser window: missing or incorrect credentials must block pages, images, and direct downloads; the username `protocols` and the shared password must allow them.
+- Test in a private browser window: missing or incorrect credentials must block pages, images, and direct downloads; the username `Goldrath Lab` and the shared password must allow them.
 - If preview deployments are enabled, verify their authentication too. Older deployments created before adding the Function may still need Cloudflare Access protection or removal.
 - If Cloudflare Access was enabled earlier, remove overlapping Access protection only after verifying Basic Authentication. Keep preview protection where still needed.
 - Cloudflare protection applies to the Cloudflare deployment. Review any separate GitHub Pages site and public repository access before considering the documentation private.
